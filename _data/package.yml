@@ -1,7 +1,7 @@
 name: nilcano
-version: "1.0"
+version: "1.1"
 license: "GPL-2.0-or-later"
-date: 2025-04-18
+date: 2026-09-24
 description: |
     Canonical conjugacy representatives in nilpotent groups
 
@@ -43,9 +43,9 @@ citeas: |
 bibtex: |
     @misc{ nilcano,
       author =           {Fern{\a'a}ndez Ayala, {\a'O}.},
-      title =            {{nilcano}, {Canonical conjugacy representatives in nilpotent groups}, {V}ersion 1.0},
-      month =            {Apr},
-      year =             {2025},
+      title =            {{nilcano}, {Canonical conjugacy representatives in nilpotent groups}, {V}ersion 1.1},
+      month =            {Sep},
+      year =             {2026},
       note =             {GAP package},
       howpublished =     {\href  {https://osferay.github.io/nilcano/} {\texttt{https://osferay.github.io/}\discretionary
                           {}{}{}\texttt{nilcano/}}},

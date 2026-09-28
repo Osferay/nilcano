@@ -1,0 +1,24 @@
+\contentsline {chapter}{\numberline {1}\textcolor {Chapter }{Preface}}{3}{chapter.1}%
+\contentsline {section}{\numberline {1.1}\textcolor {Chapter }{Nilpotent sequences}}{3}{section.1.1}%
+\contentsline {chapter}{\numberline {2}\textcolor {Chapter }{Conjugacy}}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}\textcolor {Chapter }{Canonical conjugate representatives for elements}}{4}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}\textcolor {Chapter }{CentralizerNilGroup}}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}\textcolor {Chapter }{IsConjugateNilGroup}}{4}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}\textcolor {Chapter }{CanonicalConjugateElements}}{4}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}\textcolor {Chapter }{IsCanonicalConjugateElements}}{5}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {2.1.5}\textcolor {Chapter }{InfoConjugacyElements}}{5}{subsection.2.1.5}%
+\contentsline {section}{\numberline {2.2}\textcolor {Chapter }{Canonical conjugate representatives for subgroups}}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}\textcolor {Chapter }{NormalizerNilGroup}}{5}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}\textcolor {Chapter }{IsConjugateSubgroups}}{5}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}\textcolor {Chapter }{CanonicalConjugateSubgroup}}{5}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}\textcolor {Chapter }{IsCanonicalConjugateSubgroups}}{6}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}\textcolor {Chapter }{InfoConjugacySubgroups}}{6}{subsection.2.2.5}%
+\contentsline {section}{\numberline {2.3}\textcolor {Chapter }{Canonical conjugate representatives for lists}}{6}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}\textcolor {Chapter }{CanonicalConjugateList}}{6}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}\textcolor {Chapter }{IsConjugateList}}{6}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}\textcolor {Chapter }{Intersection of subgroups and product pairs of subgroups}}{6}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}\textcolor {Chapter }{IntersectionSubgroupsNilGroups}}{6}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}\textcolor {Chapter }{SubgroupProductPair}}{6}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}\textcolor {Chapter }{ProductDecomposition}}{7}{subsection.2.4.3}%
+\contentsline {chapter}{References}{8}{chapter*.2}%
+\contentsline {chapter}{Index}{9}{section*.3}%

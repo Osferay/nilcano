@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This is an automatically generated file. -->
+<Chapter Label="Chapter_conj">
+<Heading>Conjugacy</Heading>
+
+<Section Label="Chapter_Conjugacy_Section_Canonical_conjugate_representatives_for_elements">
+<Heading>Canonical conjugate representatives for elements</Heading>
+
+ Suppose that the finitely generated group <Math>G</Math> is given by a nilpotent sequence <Math>(g_1,\dots,g_n)</Math>. 
+ For <Math>g \in G</Math> and <Math>U \leq G</Math>, we denote the conjugacy class of <Math>g</Math> under <Math>U</Math> by <Math>g^U = \{g^h \mid h \in U\}</Math>
+ and the centralizer of <Math>g</Math> in <Math>U</Math> by <Math>C_U(g) = \{h \in U \mid g^h = g\}</Math>.
+<P/>
+ Let <Math>\ll</Math> be the well-order <Math>0 \ll 1 \ll 2 \ll \dots \ll −1 \ll −2 \dots</Math> of <Math>\mathbb{Z}</Math>.
+ We extend the well-order to exponent vectors lexicographically; that is, <Math>(e_1,\dots, e_n) \ll (f_1, \dots, f_n)</Math>
+ if <Math>e_1 = f_1, \dots , e_{i−1} = f_{i−1}</Math> and <Math>e_i \ll f_i</Math> for some <Math>i \in {1,\dots,n} </Math>.
+ We order the elements of <Math>G</Math> via their exponent vectors; that is, <Math>g \ll h</Math> if <Math>e(g) \leq e(h)</Math>.
+ One of the main programs of this package is to compute the minimum element in <Math>g^U </Math> with respect to 
+ <Math>\ll</Math>; this element is known as the canonical conjugacy representative of <Math>g</Math>, which is 
+ denoted as <Math>\mathrm{Cano}_U(g)</Math>. This program also computes the centralizer <Math>C_U(g)</Math>. This package is supplementary to the
+ article of Eick and Fernández Ayala <Cite Key="cano" />.
+<ManSection>
+  <Func Arg="G, elms" Name="CentralizerNilGroup" />
+ <Description>
+ Computes the centralizer of a given set of elements <Math>elms</Math> in <Math>G</Math>.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, g, h" Name="IsConjugateNilGroup" />
+ <Description>
+ Checks if two given elements <Math>g</Math> and <Math>h</Math> in <Math>G</Math> are conjugate. If so it returns the conjugating element.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, elms" Name="CanonicalConjugateElements" />
+ <Description>
+ Computes the canonical conjugate representative of a given elements <Math>elms</Math> in <Math>G</Math>. Returns a record containing the
+ canonical conjugates, the conjugating elements to obtain the canonical conjugate and the centralizers of the given elements.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, elms" Name="IsCanonicalConjugateElements" />
+ <Description>
+ Checks if a set of elements <Math>elms</Math> in <Math>G</Math> are conjugate using the canonical representative aproach. 
+ If so it returns a record containing the canonical conjugate representative, the conjugating elements and the centralizer.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <InfoClass Name="InfoConjugacyElements" />
+ <Description>
+ Info class for the functions of canonical conjugates for elements.
+ </Description>
+</ManSection>
+
+</Section>
+
+<Section Label="Chapter_Conjugacy_Section_Canonical_conjugate_representatives_for_subgroups">
+<Heading>Canonical conjugate representatives for subgroups</Heading>
+
+ Suppose that the finitely generated group <Math>G</Math> is given by a nilpotent sequence <Math>(g_1,\dots,g_n)</Math>. 
+ Given <Math>U, V \leq G</Math> we write <Math>U^V = \{U^g \mid g ∈ V \}</Math> for the conjugacy class of <Math>U</Math> under <Math>V</Math> 
+ and <Math>N_V(U) = \{g \in V \mid U^g = U\}</Math> for the corresponding normalizer.
+ Let <Math>U \leq G</Math> be given by its basis <Math>(u_1,\dots, u_n)</Math>. Let <Math>N \leq N_G(U)</Math> and <Math>g \in N</Math>.
+ We define <Math>\mathrm{Cano}_N^U(g)</Math> as the unique reduced preimage of <Math>\mathrm{Cano}_{N/U}(gU)</Math> under the natural 
+ homomorphism <Math>N \rightarrow N/U</Math>. 
+ Now we consider two subgroups <Math>W</Math> and <Math>V</Math> of <Math>G</Math>, and write <Math>W_i = W \cap G_i </Math> for <Math>1 \leq i \leq n</Math>.
+ We define <Math>\mathrm{Cano}_V (W )</Math> inductively: suppose that <Math>U_{i+1} = \mathrm{Cano}_V (W_i+1)</Math> is given by a basis 
+ <Math>u_{i+1},\dots, u_n</Math> together with a conjugating element <Math>U_i+1 = W^v_{i+1}</Math> and its normalizer 
+ <Math>N = N_V (U_{i+1})</Math>. Suppose that <Math>W_i &lt; W_{i+1}</Math> and <Math>W_i = \langle w_i, W_{i+1}\rangle </Math>. Let 
+ <Math>w_i^\prime</Math> be the normalized power of the conjugate <Math>w^v_i</Math>. Set <Math>u_i = \mathrm{Cano}^{U_{i+1}}_N(w^\prime_i)</Math>,
+ then <Math>(u_i,\dots, u_n)</Math> is a basis for a subgroup <Math>U_i</Math> of <Math>G_i</Math>. We write <Math>\mathrm{Cano}_V (W )</Math> for the
+ subgroup <Math>U_1</Math> eventually determined by an iterated process.
+ One of the main programs of this package is to compute <Math>\mathrm{Cano}_V (W )</Math>. This program also computes the normalizer
+ of <Math> N_V(W) </Math>.
+<ManSection>
+  <Func Arg="G, U" Name="NormalizerNilGroup" />
+ <Description>
+ Computes the normalizer of a given subgroup <Math>U</Math> of <Math>G</Math>.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, U, V" Name="IsConjugateSubgroups" />
+ <Description>
+ Checks if two given subgroups <Math>U</Math> and <Math>V</Math> of <Math>G</Math> are conjugate. If so it returns the conjugating element.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, U" Name="CanonicalConjugateSubgroup" />
+ <Description>
+ Computes the canonical conjugate representative of a given subgroup <Math>U</Math> of <Math>G</Math>. Returns a record containing the
+ canonical conjugate subgroup, the conjugating element and the normalizer of the given subgroup.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, U, V" Name="IsCanonicalConjugateSubgroups" />
+ <Description>
+ Checks if two subgroup <Math>U,V</Math> of <Math>G</Math> are conjugate using the canonical representative aproach. If so it
+ returns a record containing the canonical conjugate subgroup, the conjugating elements and the normalizer of the given subgroups.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <InfoClass Name="InfoConjugacySubgroups" />
+ <Description>
+ Info class for the functions of canonical conjugates for subgroups.
+ </Description>
+</ManSection>
+
+</Section>
+
+<Section Label="Chapter_Conjugacy_Section_Canonical_conjugate_representatives_for_lists">
+<Heading>Canonical conjugate representatives for lists</Heading>
+
+<ManSection>
+  <Func Arg="G, list" Name="CanonicalConjugateList" />
+ <Description>
+ Given a list of elements of a nilpotent group <Math>G</Math>, returns a list of canonical conjugacy representatives of the list and the positions of the elements that
+ belong to the given canonical conjugacy class.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, list" Name="IsConjugateList" />
+ <Description>
+ Given a list of elements of a nilpotent group <Math>G</Math>, returns a list of conjugacy representatives of the list and the positions of the elements that
+ belong to the given conjugacy class.
+ </Description>
+</ManSection>
+
+</Section>
+
+<Section Label="Chapter_Conjugacy_Section_Intersection_of_subgroups_and_product_pairs_of_subgroups">
+<Heading>Intersection of subgroups and product pairs of subgroups</Heading>
+
+ These algorithms are based on Eddie's work <Cite Key="Eddie" />.
+<ManSection>
+  <Func Arg="G, U, V" Name="IntersectionSubgroupsNilGroups" />
+ <Description>
+ Given two subgroups <Math>U,V</Math> of a nilpotent group <Math>G</Math> computes the intersection of both subgroups.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, U, V" Name="SubgroupProductPair" />
+ <Description>
+ Given two subgroups <Math>U,V</Math> of a nilpotent group <Math>G</Math>, computes the subgroup product pair of both subgroups.
+ </Description>
+</ManSection>
+
+<ManSection>
+  <Func Arg="G, U, V, g" Name="ProductDecomposition" />
+ <Description>
+ Given two subgroups <Math>U,V</Math> of a nilpotent group <Math>G</Math> and an element <Math>g</Math> in <Math>G</Math> computes the decomposition of <Math>g</Math>
+ with respect to the product pair of the two subgroups.
+ </Description>
+</ManSection>
+
+</Section>
+
+</Chapter>
+

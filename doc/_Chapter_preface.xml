@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This is an automatically generated file. -->
+<Chapter Label="Chapter_preface">
+<Heading>Preface</Heading>
+
+ In this package we compute the canonical conjugacy representatives of elements and subgroups of
+ nilpotent groups given by a nilpotent sequence.
+ This package also includes functions to compute the intersection of subgroups of nilpotent
+ groups and to compute the product of subgroups of nilpotent groups.
+<Section Label="Chapter_Preface_Section_Nilpotent_sequences">
+<Heading>Nilpotent sequences</Heading>
+
+ Let <Math>G</Math> be a finitely generated nilpotent group. Then <Math>G</Math> has a series <Math>G = G_1 > G_2 > \dots > G_n > G_{n+1} = \{1\}</Math>
+ so that each <Math>G_i</Math> is normal in <Math>G</Math> and each quotient <Math>G_i/G_{i+1}</Math> is cyclic and central in <Math>G/G_{i+1}</Math>. 
+ We call such a series a nilpotent series of <Math>G</Math>. Then <Math>(g_1,\dots, g_n)</Math> is called a nilpotent sequence
+ of <Math>G</Math> and <Math>(o_1,\dots, o_n)</Math> are its relative orders. Let <Math>I=\{ i\in \mathbb{Z} \mid o_i \neq \infty \}</Math>.
+ Note that the nilpotent sequence determines its
+ nilpotent series by <Math>G_i = \langle g_i,\dots, g_n \rangle</Math> holds for <Math>1 \leq i \leq n</Math>.
+<P/>
+ Each element <Math>g \in G</Math> can be written uniquely as <Math>g = g_1^{e_1} \dots g_n^{e_n}</Math> with <Math>e_i \in \mathbb{Z}</Math>
+ and <Math>e_i \in \{0,\dots, o_{i}-1\}</Math> if <Math>i \in I</Math>. The factorisation <Math> g_1^{e_1} \dots g_n^{e_n}</Math> for
+ <Math>g \in G</Math> is called the normal form of <Math>g</Math>. The associated integer vector <Math>(e_1,\dots, e_n)</Math> is the
+ exponent vector of <Math>g</Math>. We write <Math>e(g) = (e_1, \dots , e_n)</Math>. If <Math>e_1 = \dots = e_{i−1} = 0</Math> and 
+ <Math>e_i \neq 0</Math>, then we write <Math>\mathrm{dep}(g) = i</Math> and call this the depth of <Math>g</Math>. The leading exponent of an
+ element <Math>g</Math> is <Math>e_d</Math> where <Math>d = \mathrm{dep}(g)</Math>. The identity element satisfies <Math>\mathrm{dep}(1) = n + 1</Math> and does not
+ have leading exponent.
+</Section>
+
+</Chapter>
+
