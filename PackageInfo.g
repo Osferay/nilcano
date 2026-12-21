@@ -55,7 +55,7 @@ PackageDoc := rec(
 
 Dependencies := rec(
   GAP := ">= 4.13",
-  NeededOtherPackages := [ ],
+  NeededOtherPackages := [ [ "polycyclic", ">= 2.16" ] ],
   SuggestedOtherPackages := [ ],
   ExternalConditions := [ ],
 ),
