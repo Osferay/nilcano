@@ -16,16 +16,16 @@
   <mrclass>20F18 (20E45)</mrclass>
 </article></entry>
 
-<entry id="Eddie"><article>,
+<entry id="Eddie"><article>
     <author>
         <name><first>Eddie</first><last>Lo</last></name>
     </author>
     <title>Finding intersections and normalizers in finitely generated nilpotent groups</title>
-    <journal> Journal of Symbolic Computation </journal>
-    <volume> 25 </volume>
-    <year> 1998 </year>
-    <volume>1</volume>
-    <pages> 45 -- 59 </pages>
+    <journal>Journal of Symbolic Computation</journal>
+    <year>1998</year>
+    <volume>25</volume>
+    <number>1</number>
+    <pages>45–59</pages>
     <mrnumber>1600614</mrnumber>
     <mrclass>20-04 (20F18)</mrclass>
 </article></entry>
